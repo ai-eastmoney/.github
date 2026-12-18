@@ -2,7 +2,7 @@
 
 <h1><img src="./mx-logo.png" width="30" height="30" alt=""> 东方财富 · 妙想</h1>
 
-**Financial intelligence, ready for people and AI agents.**
+**Powering AI-native investment research.**
 
 妙想大模型 · 妙想问答 · 妙想 Work · AI 研究员 · 开发者生态
 
@@ -89,7 +89,7 @@ npx skills add ai-eastmoney/EastmoneySkills --skill mx-finance-data stock-diagno
 
 ## English
 
-**Eastmoney Miaoxiang brings financial intelligence to both people and AI agents.**
+**Eastmoney Miaoxiang powers AI-native investment research for investors, researchers, and AI agents.**
 
 Backed by **Eastmoney (SZSE: 300059)**, our self-developed **Miaoxiang Financial LLM**, and **[Choice Financial Data](https://choice.eastmoney.com/)**, our ecosystem spans **[Miaoxiang Q&A](https://ai.eastmoney.com/)**, **[Miaoxiang Work](https://ai.eastmoney.com/work)**, **[Miaoxiang Experts](https://ai.eastmoney.com/experts) & [AI Researcher](https://ai.eastmoney.com/research)**, and open developer tooling:
 
