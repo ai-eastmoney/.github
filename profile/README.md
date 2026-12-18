@@ -11,7 +11,7 @@
 [![妙想 Skills](https://img.shields.io/badge/Skills-技能中心-6546C6?style=flat-square)](https://ai.eastmoney.com/skills)
 [![GitHub Repos](https://img.shields.io/badge/GitHub-开源项目-1F2328?style=flat-square)](https://github.com/orgs/ai-eastmoney/repositories)
 
-[生态全景](#miaoxiang-ecosystem--妙想生态全景) · [核心价值](#why-miaoxiang--核心价值) · [快速开始](#open-development--从这里开始构建) · [English](#english)
+[生态全景](#miaoxiang-ecosystem--妙想生态全景) · [核心价值](#why-miaoxiang--核心价值) · [快速接入](#quick-start--开发者快速接入) · [English](#english)
 
 </div>
 
@@ -42,29 +42,34 @@
 - **从即时问答到深度投研的全流程协同**：贯通 **[妙想问答](https://ai.eastmoney.com/)**、**[妙想 Work](https://ai.eastmoney.com/work)** 与 **[妙想专家](https://ai.eastmoney.com/experts) / [AI 研究员](https://ai.eastmoney.com/research)**，覆盖日常行情洞察、复杂任务交办、研报框架复现与可刷新数据底稿生成。
 - **MCP 与 Skills 双层开放，开箱即用**：以 **MCP** 暴露标准化金融原子工具，以 **Agent Skills** 沉淀可复用投研方法论，开发者无需重复封装底层接口即可接入 Codex、Claude Code、Cursor 等主流客户端。
 
-## Open development · 从这里开始构建
+## Quick Start · 开发者快速接入
 
-### [EastmoneyMCP](https://github.com/ai-eastmoney/EastmoneyMCP) & [EastmoneySkills](https://github.com/ai-eastmoney/EastmoneySkills)
+面向 `Codex` · `Claude Code` · `Cursor` 及任意 MCP 兼容客户端，提供 **MCP 工具协议**与 **Agent Skills 技能包**两种开放接入方式：
 
-`MCP` · `Agent Skills` · `Choice Data` · `Financial Research`
+| 开源项目 | 定位 | 核心能力 | 入口 |
+| --- | --- | --- | --- |
+| **[EastmoneyMCP](https://github.com/ai-eastmoney/EastmoneyMCP)** | 标准化金融工具协议 | 股票/基金/债券/宏观取数、多条件选股、公告/研报/新闻检索 | [产品主页](https://ai.eastmoney.com/mxmcp) · [接入指南](https://github.com/ai-eastmoney/EastmoneyMCP/blob/main/docs/mcp-install.md) |
+| **[EastmoneySkills](https://github.com/ai-eastmoney/EastmoneySkills)** | 可复用投研技能包 | 金融取数（`mx-finance-data`）、个股诊断（`stock-diagnosis`）、行研与报告生成 | [技能中心](https://ai.eastmoney.com/skills) · [技能目录](https://github.com/ai-eastmoney/EastmoneySkills#readme) |
 
-**1. 安装 Agent Skills（推荐从金融取数与个股诊断开始）：**
+### 1. 安装 Agent Skills
+
+推荐从金融取数与个股诊断两个核心技能开始：
 
 ```bash
 npx skills add ai-eastmoney/EastmoneySkills --skill mx-finance-data stock-diagnosis
 ```
 
-**2. 接入妙想 MCP：**
+### 2. 接入妙想 MCP
 
-在 [妙想技能中心](https://ai.eastmoney.com/skills) 获取 API Key，参照 [MCP 接入文档](https://mxapi.eastmoney.com/mxds/doc/mcp-install.md) 在 Codex、Claude Code、Cursor 或其他支持 MCP 的客户端中完成配置。
+前往 [妙想技能中心](https://ai.eastmoney.com/skills) 获取 API Key，参照 [MCP 接入文档](https://mxapi.eastmoney.com/mxds/doc/mcp-install.md) 在 Codex、Claude Code、Cursor 等客户端中完成配置即可调用。
 
-**典型投研任务示例：**
+### 3. 典型投研任务示例
 
-- **查数据** · 查询贵州茅台近三个完整财年的营收、归母净利润和经营活动现金流，按报告期列成一张表。
-- **筛标的** · 在沪深 A 股中筛选最新年报 ROE 超过 15%、资产负债率低于 50% 的公司，列出指标口径和数据日期。
-- **做研究** · 结合公司财报、行业数据与近期公告，比较两家公司的盈利驱动、现金流和主要风险，并附上来源。
-
-[EastmoneyMCP 仓库](https://github.com/ai-eastmoney/EastmoneyMCP) · [MCP 接入指南](https://github.com/ai-eastmoney/EastmoneyMCP/blob/main/docs/mcp-install.md) · [EastmoneySkills 仓库](https://github.com/ai-eastmoney/EastmoneySkills) · [技能中心](https://ai.eastmoney.com/skills)
+| 场景 | 示例指令 |
+| --- | --- |
+| **财务取数** | 查询贵州茅台近三个完整财年的营收、归母净利润和经营活动现金流，按报告期列成一张表。 |
+| **定量选股** | 在沪深 A 股中筛选最新年报 ROE 超过 15%、资产负债率低于 50% 的公司，列出指标口径和数据日期。 |
+| **深度对比** | 结合公司财报、行业数据与近期公告，比较两家公司的盈利驱动、现金流和主要风险，并附上来源。 |
 
 ## Build with us · 一起构建
 
