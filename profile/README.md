@@ -9,7 +9,7 @@
 妙想大模型 · 妙想问答 · 妙想 Work · AI 研究员 · 开发者生态
 
 [![妙想官网](https://img.shields.io/badge/Miaoxiang-官方网站-245BDB?style=flat-square)](https://ai.eastmoney.com/)
-[![MCP 接入文档](https://img.shields.io/badge/MCP-接入文档-087E8B?style=flat-square)](https://mxapi.eastmoney.com/mxds/doc/mcp-install.md)
+[![妙想 MCP](https://img.shields.io/badge/MCP-产品主页-087E8B?style=flat-square)](https://ai.eastmoney.com/mxmcp)
 [![妙想 Skills](https://img.shields.io/badge/Skills-技能中心-6546C6?style=flat-square)](https://ai.eastmoney.com/skills)
 [![GitHub Repos](https://img.shields.io/badge/GitHub-开源项目-1F2328?style=flat-square)](https://github.com/orgs/ai-eastmoney/repositories)
 
@@ -26,8 +26,8 @@
 | 方向 | 产品与项目 | 核心能力 |
 | --- | --- | --- |
 | **Financial Q&A** | **[妙想问答](https://ai.eastmoney.com/)** | 面向投资者与研究者的金融多模态智能问答，支持行情复盘、个股/基金/宏观分析、图表生成与观点全程溯源。 |
-| **Agent Workspace** | **[妙想 Work](https://ai.eastmoney.com/)** | 下一代智能投研工作台，支持一句话交办复杂投研任务，打通信息检索、数据分析、报告撰写与办公协同。 |
-| **AI Research & Experts** | **妙想专家 · AI 研究员** | 面向专业投研场景的多专家协同体系，支持深度研报解读、研报框架复现与可刷新的 Choice 数据底稿生成。 |
+| **Agent Workspace** | **[妙想 Work](https://ai.eastmoney.com/work)** | 下一代智能投研工作台，支持一句话交办复杂投研任务，打通信息检索、数据分析、报告撰写与办公协同。 |
+| **AI Research & Experts** | **[妙想专家](https://ai.eastmoney.com/experts) · AI 研究员** | 面向专业投研场景的多专家协同体系，支持深度研报解读、研报框架复现与可刷新的 Choice 数据底稿生成。 |
 | **Data Foundation** | **Choice 金融数据底座** | 覆盖 A 股、港美股、基金、债券与宏观经济的全市场结构化数据，以及上市公司公告、研报与实时资讯。 |
 | **Developer Ecosystem** | **[EastmoneyMCP](https://github.com/ai-eastmoney/EastmoneyMCP) · [EastmoneySkills](https://github.com/ai-eastmoney/EastmoneySkills)** | 面向 AI Agent 的标准化工具协议与可复用技能包，覆盖金融取数、条件选股、个股诊断、行业研究与报告生成。 |
 
@@ -88,7 +88,7 @@ npx skills add ai-eastmoney/EastmoneySkills --skill mx-finance-data stock-diagno
 
 **Eastmoney Miaoxiang brings financial intelligence to both people and AI agents.**
 
-Backed by **Eastmoney (SZSE: 300059)**, our self-developed **Miaoxiang Financial LLM**, and **Choice Financial Data**, our ecosystem spans **Miaoxiang Q&A**, **Miaoxiang Work**, **Miaoxiang Experts & AI Researcher**, and open developer tooling:
+Backed by **Eastmoney (SZSE: 300059)**, our self-developed **Miaoxiang Financial LLM**, and **Choice Financial Data**, our ecosystem spans **Miaoxiang Q&A**, **[Miaoxiang Work](https://ai.eastmoney.com/work)**, **[Miaoxiang Experts](https://ai.eastmoney.com/experts) & AI Researcher**, and open developer tooling:
 
 - **[EastmoneyMCP](https://github.com/ai-eastmoney/EastmoneyMCP/blob/main/README.en.md)**: Connects MCP-compatible clients (Codex, Claude Code, Cursor, etc.) to market data, financial statements, stock screening, and financial news/announcements.
 - **[EastmoneySkills](https://github.com/ai-eastmoney/EastmoneySkills/blob/main/README.en.md)**: Provides reusable Agent Skills for financial data retrieval, equity diagnosis, industry research, and report generation.
