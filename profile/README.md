@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/eastmoney-logo.png" width="166" alt="东方财富">
-
 <h1><img src="https://ai-oss.eastmoney.com/web/prd/llm-static-resources/chat/favicon.png" width="24" height="24" alt=""> 东方财富 · 妙想</h1>
 
 **Financial intelligence, ready for your AI agents.**
