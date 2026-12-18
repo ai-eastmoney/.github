@@ -11,7 +11,7 @@
 [![妙想 Skills](https://img.shields.io/badge/Skills-技能中心-6546C6?style=flat-square)](https://ai.eastmoney.com/skills)
 [![GitHub Repos](https://img.shields.io/badge/GitHub-开源项目-1F2328?style=flat-square)](https://github.com/orgs/ai-eastmoney/repositories)
 
-[生态全景](#miaoxiang-ecosystem--妙想生态全景) · [核心能力](#built-for-financial-research--为专业投研而构建) · [快速开始](#open-development--从这里开始构建) · [English](#english)
+[生态全景](#miaoxiang-ecosystem--妙想生态全景) · [核心价值](#why-miaoxiang--核心价值) · [快速开始](#open-development--从这里开始构建) · [English](#english)
 
 </div>
 
@@ -35,19 +35,12 @@
   <a href="https://github.com/ai-eastmoney/EastmoneySkills">EastmoneySkills</a>
 </p>
 
-## Built for financial research · 为专业投研而构建
+## Why Miaoxiang · 核心价值
 
-### 金融级数据口径与多资产覆盖
-
-投研分析依赖准确的报告期、指标口径与时间序列。我们基于 Choice 金融数据底座，将行情、财务报表、估值指标与宏观数据标准化输出，减少 Agent 在取数与对齐阶段的幻觉。
-
-### 从智能问答到全流程投研协同
-
-从**妙想问答**的即时市场洞察，到**妙想 Work** 与 **AI 研究员**的深度研报分析与底稿生成，再到面向开发者的 **MCP 与 Skills**，我们将结构化取数与公告、研报、新闻等非结构化资讯结合，让每一次研究结论可溯源、可验证。
-
-### 开放、标准化的 Agent 接入体验
-
-通过 **MCP** 与 **Agent Skills** 两种开放形态，开发者无需重复封装底层金融接口，即可在 Codex、Claude Code、Cursor 等主流客户端中直接调用东方财富的金融数据与投研能力。
+- **金融级数据底座，降低模型幻觉**：直连 [Choice 金融数据](https://choice.eastmoney.com/) 体系，严格对齐报告期、复权方式与财务指标口径，为分析与决策提供确定性的行情、财务、估值与宏观数据输入。
+- **数据与资讯联动，结论全程可溯源**：将结构化取数与公告、卖方研报、实时新闻联合检索，保留数据日期与原文来源，使每一次选股、对比与个股诊断有据可查、可复核。
+- **从即时问答到深度投研的全流程协同**：贯通 **[妙想问答](https://ai.eastmoney.com/)**、**[妙想 Work](https://ai.eastmoney.com/work)** 与 **[妙想专家](https://ai.eastmoney.com/experts) / [AI 研究员](https://ai.eastmoney.com/research)**，覆盖日常行情洞察、复杂任务交办、研报框架复现与可刷新数据底稿生成。
+- **MCP 与 Skills 双层开放，开箱即用**：以 **MCP** 暴露标准化金融原子工具，以 **Agent Skills** 沉淀可复用投研方法论，开发者无需重复封装底层接口即可接入 Codex、Claude Code、Cursor 等主流客户端。
 
 ## Open development · 从这里开始构建
 
