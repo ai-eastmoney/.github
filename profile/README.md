@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1><img src="https://ai-oss.eastmoney.com/web/prd/llm-static-resources/chat/assets/mxLogo-DOvEhJd_.png" width="30" height="30" alt=""> 东方财富 · 妙想</h1>
+<h1><img src="./mx-logo.png" width="30" height="30" alt=""> 东方财富 · 妙想</h1>
 
 **Financial intelligence, ready for people and AI agents.**
 
@@ -57,7 +57,7 @@ npx skills add ai-eastmoney/EastmoneySkills --skill mx-finance-data stock-diagno
 
 **2. 接入妙想 MCP：**
 
-在 [妙想 Skills 官网](https://ai.eastmoney.com/skills) 获取 API Key，参照 [MCP 接入文档](https://mxapi.eastmoney.com/mxds/doc/mcp-install.md) 在 Codex、Claude Code、Cursor 或其他支持 MCP 的客户端中完成配置。
+在 [妙想技能中心](https://ai.eastmoney.com/skills) 获取 API Key，参照 [MCP 接入文档](https://mxapi.eastmoney.com/mxds/doc/mcp-install.md) 在 Codex、Claude Code、Cursor 或其他支持 MCP 的客户端中完成配置。
 
 **典型投研任务示例：**
 
@@ -86,7 +86,7 @@ npx skills add ai-eastmoney/EastmoneySkills --skill mx-finance-data stock-diagno
 
 **Eastmoney Miaoxiang brings financial intelligence to both people and AI agents.**
 
-Backed by **Eastmoney (SZSE: 300059)**, our self-developed **Miaoxiang Financial LLM**, and **[Choice Financial Data](https://choice.eastmoney.com/)**, our ecosystem spans **Miaoxiang Q&A**, **[Miaoxiang Work](https://ai.eastmoney.com/work)**, **[Miaoxiang Experts](https://ai.eastmoney.com/experts) & [AI Researcher](https://ai.eastmoney.com/research)**, and open developer tooling:
+Backed by **Eastmoney (SZSE: 300059)**, our self-developed **Miaoxiang Financial LLM**, and **[Choice Financial Data](https://choice.eastmoney.com/)**, our ecosystem spans **[Miaoxiang Q&A](https://ai.eastmoney.com/)**, **[Miaoxiang Work](https://ai.eastmoney.com/work)**, **[Miaoxiang Experts](https://ai.eastmoney.com/experts) & [AI Researcher](https://ai.eastmoney.com/research)**, and open developer tooling:
 
 - **[EastmoneyMCP](https://github.com/ai-eastmoney/EastmoneyMCP/blob/main/README.en.md)**: Connects MCP-compatible clients (Codex, Claude Code, Cursor, etc.) to market data, financial statements, stock screening, and financial news/announcements.
 - **[EastmoneySkills](https://github.com/ai-eastmoney/EastmoneySkills/blob/main/README.en.md)**: Provides reusable Agent Skills for financial data retrieval, equity diagnosis, industry research, and report generation.
