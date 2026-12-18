@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://ai-oss.eastmoney.com/web/prd/llm-static-resources/chat/favicon.png" width="40" height="40" alt="东方财富妙想">
+<img src="https://quote.eastmoney.com/newstatic/images/logo.png" width="136" alt="东方财富网">
 
 # 东方财富 · 妙想
 
