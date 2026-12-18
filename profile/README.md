@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1><img src="./mx-logo.png" width="30" height="30" alt=""> 东方财富 · 妙想</h1>
+<h1><img src="./mx-logo.png" width="30" height="30" align="absmiddle" alt=""> 东方财富 · 妙想</h1>
 
 **Powering AI-native investment research.**
 
@@ -22,7 +22,11 @@
 ## Miaoxiang Ecosystem · 妙想生态全景
 
 <p align="center">
-  <img src="./architecture-light.svg" alt="东方财富 · 妙想全景架构图" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./architecture-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./architecture-light.svg">
+    <img src="./architecture-light.svg" alt="东方财富 · 妙想全景架构图" width="100%">
+  </picture>
 </p>
 
 <p align="center">
@@ -85,7 +89,7 @@ npx skills add ai-eastmoney/EastmoneySkills --skill mx-finance-data stock-diagno
 
 东方财富信息股份有限公司（**SZSE: 300059**）是中国领先的互联网金融服务平台，旗下拥有东方财富网、天天基金、东方财富证券及 Choice 金融终端等核心产品，为个人投资者与机构客户提供全方位的金融数据、资讯与智能投研服务。
 
-[东方财富官网](https://www.eastmoney.com/) · [妙想官网](https://ai.eastmoney.com/) · [妙想技能中心](https://ai.eastmoney.com/skills)
+[东方财富官网](https://www.eastmoney.com/) · [妙想官网](https://ai.eastmoney.com/) · [妙想 MCP](https://ai.eastmoney.com/mxmcp) · [妙想技能中心](https://ai.eastmoney.com/skills)
 
 ## English
 
@@ -96,4 +100,4 @@ Backed by **Eastmoney (SZSE: 300059)**, our self-developed **Miaoxiang Financial
 - **[EastmoneyMCP](https://github.com/ai-eastmoney/EastmoneyMCP/blob/main/README.en.md)**: Connects MCP-compatible clients (Codex, Claude Code, Cursor, etc.) to market data, financial statements, stock screening, and financial news/announcements.
 - **[EastmoneySkills](https://github.com/ai-eastmoney/EastmoneySkills/blob/main/README.en.md)**: Provides reusable Agent Skills for financial data retrieval, equity diagnosis, industry research, and report generation.
 
-[Explore repositories](https://github.com/orgs/ai-eastmoney/repositories) · [Miaoxiang](https://ai.eastmoney.com/) · [Skills Hub](https://ai.eastmoney.com/skills)
+[Explore repositories](https://github.com/orgs/ai-eastmoney/repositories) · [Miaoxiang](https://ai.eastmoney.com/) · [MCP Portal](https://ai.eastmoney.com/mxmcp) · [Skills Hub](https://ai.eastmoney.com/skills)

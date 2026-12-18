@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 448" width="960" height="448" role="img" aria-label="东方财富 · 妙想全景架构图">
+  <defs>
+    <linearGradient id="bgGradD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="blueBarD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <linearGradient id="devBarD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="baseGradD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <marker id="arrowBlueD" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#60A5FA"/>
+    </marker>
+    <marker id="arrowPurpleD" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="1" y="1" width="958" height="446" rx="16" fill="url(#bgGradD)" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Tier 1 Label -->
+  <text x="28" y="28" class="sans" font-size="11" font-weight="600" fill="#8B949E" letter-spacing="1.2">ENTRY POINTS · 使用入口</text>
+
+  <!-- Tier 1 Left Card: Users -->
+  <rect x="28" y="38" width="436" height="72" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="48" y="64" class="sans" font-size="15" font-weight="700" fill="#F0F6FC">个人投资者 &amp; 机构研究员</text>
+  <rect x="48" y="76" width="62" height="22" rx="11" fill="#1E3A8A" fill-opacity="0.45" stroke="#3B82F6" stroke-opacity="0.4"/>
+  <text x="79" y="91" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#93C5FD">Web 端</text>
+  <rect x="118" y="76" width="68" height="22" rx="11" fill="#1E3A8A" fill-opacity="0.45" stroke="#3B82F6" stroke-opacity="0.4"/>
+  <text x="152" y="91" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#93C5FD">妙想 App</text>
+  <rect x="194" y="76" width="84" height="22" rx="11" fill="#1E3A8A" fill-opacity="0.45" stroke="#3B82F6" stroke-opacity="0.4"/>
+  <text x="236" y="91" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#93C5FD">专业投研终端</text>
+
+  <!-- Tier 1 Right Card: AI Agents -->
+  <rect x="496" y="38" width="436" height="72" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="516" y="64" class="sans" font-size="15" font-weight="700" fill="#F0F6FC">AI Agents &amp; 开发者客户端</text>
+  <rect x="516" y="76" width="60" height="22" rx="11" fill="#4C1D95" fill-opacity="0.4" stroke="#8B5CF6" stroke-opacity="0.45"/>
+  <text x="546" y="91" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#C4B5FD">Codex</text>
+  <rect x="584" y="76" width="92" height="22" rx="11" fill="#4C1D95" fill-opacity="0.4" stroke="#8B5CF6" stroke-opacity="0.45"/>
+  <text x="630" y="91" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#C4B5FD">Claude Code</text>
+  <rect x="684" y="76" width="62" height="22" rx="11" fill="#4C1D95" fill-opacity="0.4" stroke="#8B5CF6" stroke-opacity="0.45"/>
+  <text x="715" y="91" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#C4B5FD">Cursor</text>
+  <rect x="754" y="76" width="94" height="22" rx="11" fill="#134E4A" fill-opacity="0.5" stroke="#14B8A6" stroke-opacity="0.45"/>
+  <text x="801" y="91" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#5EEAD4">MCP Clients</text>
+
+  <!-- Connectors Tier 1 -> Tier 2 -->
+  <line x1="246" y1="110" x2="246" y2="144" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrowBlueD)"/>
+  <line x1="714" y1="110" x2="714" y2="144" stroke="#A78BFA" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrowPurpleD)"/>
+
+  <!-- Tier 2 Left Card: Miaoxiang Product Suite -->
+  <rect x="28" y="150" width="436" height="142" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <path d="M 40 150 H 452 A 12 12 0 0 1 464 162 V 154 H 28 V 162 A 12 12 0 0 1 40 150 Z" fill="url(#blueBarD)"/>
+  <text x="48" y="177" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">妙想智能投研应用矩阵</text>
+  <text x="444" y="177" text-anchor="end" class="mono" font-size="11" fill="#60A5FA">ai.eastmoney.com</text>
+
+  <!-- 2x2 Sub-cards -->
+  <rect x="48" y="190" width="192" height="40" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <text x="60" y="208" class="sans" font-size="13" font-weight="700" fill="#E6EDF3">妙想问答</text>
+  <text x="60" y="223" class="sans" font-size="11" fill="#8B949E">多模态金融问答与图表溯源</text>
+
+  <rect x="252" y="190" width="192" height="40" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <text x="264" y="208" class="sans" font-size="13" font-weight="700" fill="#E6EDF3">妙想 Work</text>
+  <text x="264" y="223" class="sans" font-size="11" fill="#8B949E">一句话交办复杂投研工作台</text>
+
+  <rect x="48" y="238" width="192" height="40" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <text x="60" y="256" class="sans" font-size="13" font-weight="700" fill="#E6EDF3">妙想专家</text>
+  <text x="60" y="271" class="sans" font-size="11" fill="#8B949E">多专家协同与深度视角分析</text>
+
+  <rect x="252" y="238" width="192" height="40" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <text x="264" y="256" class="sans" font-size="13" font-weight="700" fill="#E6EDF3">AI 研究员</text>
+  <text x="264" y="271" class="sans" font-size="11" fill="#8B949E">研报复现与 Choice 数据底稿</text>
+
+  <!-- Tier 2 Right Card: Developer Open Ecosystem -->
+  <rect x="496" y="150" width="436" height="142" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <path d="M 508 150 H 920 A 12 12 0 0 1 932 162 V 154 H 496 V 162 A 12 12 0 0 1 508 150 Z" fill="url(#devBarD)"/>
+  <text x="516" y="177" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">开发者开放双引擎</text>
+  <text x="912" y="177" text-anchor="end" class="mono" font-size="11" fill="#A78BFA">github.com/ai-eastmoney</text>
+
+  <!-- MCP Sub-card -->
+  <rect x="516" y="190" width="396" height="40" rx="8" fill="#042F2E" fill-opacity="0.55" stroke="#115E59" stroke-width="1"/>
+  <text x="530" y="208" class="mono" font-size="13" font-weight="700" fill="#5EEAD4">EastmoneyMCP</text>
+  <text x="652" y="208" class="sans" font-size="11" font-weight="600" fill="#2DD4BF">· 原子工具协议层</text>
+  <text x="530" y="223" class="sans" font-size="11" fill="#94A3B8">行情 · 财务 · 估值 · 条件选股 · 公告 / 研报 / 资讯检索</text>
+
+  <!-- Skills Sub-card -->
+  <rect x="516" y="238" width="396" height="40" rx="8" fill="#2E1065" fill-opacity="0.55" stroke="#5B21B6" stroke-width="1"/>
+  <text x="530" y="256" class="mono" font-size="13" font-weight="700" fill="#C4B5FD">EastmoneySkills</text>
+  <text x="668" y="256" class="sans" font-size="11" font-weight="600" fill="#A78BFA">· 投研工作流编排层</text>
+  <text x="530" y="271" class="sans" font-size="11" fill="#94A3B8">金融取数 · 个股诊断 · 行业研究 · 研报复盘 · 报告撰写</text>
+
+  <!-- Connectors Tier 2 -> Tier 3 -->
+  <line x1="246" y1="292" x2="246" y2="326" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrowBlueD)"/>
+  <line x1="714" y1="292" x2="714" y2="326" stroke="#A78BFA" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrowPurpleD)"/>
+
+  <!-- Tier 3 Foundation Card -->
+  <rect x="28" y="332" width="904" height="92" rx="14" fill="url(#baseGradD)" stroke="#3B82F6" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="48" y="356" class="sans" font-size="11" font-weight="600" fill="#93C5FD" letter-spacing="1.2">FOUNDATION · 模型与数据底座</text>
+  <text x="48" y="381" class="sans" font-size="17" font-weight="700" fill="#FFFFFF">妙想金融大模型  ×  Choice 金融数据底座</text>
+  <text x="912" y="380" text-anchor="end" class="mono" font-size="12" fill="#BFDBFE">SZSE: 300059 · Eastmoney</text>
+
+  <!-- Data Domain Pills -->
+  <g font-size="11" font-weight="500">
+    <rect x="48" y="393" width="114" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="105" y="408" text-anchor="middle" class="sans" fill="#E2E8F0">A股 / 港美股行情</text>
+
+    <rect x="170" y="393" width="84" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="212" y="408" text-anchor="middle" class="sans" fill="#E2E8F0">财务与估值</text>
+
+    <rect x="262" y="393" width="84" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="304" y="408" text-anchor="middle" class="sans" fill="#E2E8F0">基金与债券</text>
+
+    <rect x="354" y="393" width="76" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="392" y="408" text-anchor="middle" class="sans" fill="#E2E8F0">宏观经济</text>
+
+    <rect x="438" y="393" width="96" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="486" y="408" text-anchor="middle" class="sans" fill="#E2E8F0">公告与卖方研报</text>
+
+    <rect x="542" y="393" width="84" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="584" y="408" text-anchor="middle" class="sans" fill="#E2E8F0">实时财经资讯</text>
+
+    <rect x="634" y="393" width="96" height="22" rx="11" fill="#3B82F6" fill-opacity="0.32" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <text x="682" y="408" text-anchor="middle" class="sans" fill="#DBEAFE">口径一致 · 可溯源</text>
+  </g>
+</svg>
