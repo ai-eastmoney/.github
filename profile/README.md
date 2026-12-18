@@ -11,7 +11,7 @@
 [![妙想 Skills](https://img.shields.io/badge/Skills-技能中心-6546C6?style=flat-square)](https://ai.eastmoney.com/skills)
 [![GitHub Repos](https://img.shields.io/badge/GitHub-开源项目-1F2328?style=flat-square)](https://github.com/orgs/ai-eastmoney/repositories)
 
-[产品矩阵](#what-we-build--我们在构建什么) · [核心能力](#built-for-financial-research--为专业投研而构建) · [快速开始](#open-development--从这里开始构建) · [English](#english)
+[生态全景](#miaoxiang-ecosystem--妙想生态全景) · [核心能力](#built-for-financial-research--为专业投研而构建) · [快速开始](#open-development--从这里开始构建) · [English](#english)
 
 </div>
 
@@ -19,7 +19,7 @@
 
 **这里是东方财富妙想（Eastmoney Miaoxiang）官方 GitHub 组织。** 我们以东方财富自主研发的**妙想金融大模型**与 **Choice 金融数据**为底座，打造了覆盖**妙想问答、妙想 Work、妙想专家与 AI 研究员**的智能投研产品矩阵，并向开发者开放标准化的 **MCP 服务**与 **Agent Skills**，让专业金融数据、资讯检索与投研工作流无缝接入各类 AI 客户端。
 
-## What we build · 我们在构建什么
+## Miaoxiang Ecosystem · 妙想生态全景
 
 <p align="center">
   <img src="./architecture-light.svg" alt="东方财富 · 妙想全景架构图" width="100%">
