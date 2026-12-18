@@ -17,7 +17,7 @@
 
 ---
 
-**这里是东方财富妙想（Eastmoney Miaoxiang）官方 GitHub 组织。** 我们以东方财富自主研发的**妙想金融大模型**与 **Choice 金融数据**为底座，打造了覆盖**妙想问答、妙想 Work、妙想专家与 AI 研究员**的智能投研产品矩阵，并向开发者开放标准化的 **MCP 服务**与 **Agent Skills**，让专业金融数据、资讯检索与投研工作流无缝接入各类 AI 客户端。
+**东方财富妙想（Eastmoney Miaoxiang）官方开源与开发者组织。** 依托自研**妙想金融大模型**与 **[Choice 金融数据底座](https://choice.eastmoney.com/)**，我们将覆盖问答、工作台与深度研究的智能投研能力，以标准化的 **MCP** 与 **Agent Skills** 形态开放给全球开发者与 AI 客户端。
 
 ## Miaoxiang Ecosystem · 妙想生态全景
 
