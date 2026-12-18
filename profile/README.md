@@ -71,14 +71,15 @@ npx skills add ai-eastmoney/EastmoneySkills --skill mx-finance-data stock-diagno
 | **定量选股** | 在沪深 A 股中筛选最新年报 ROE 超过 15%、资产负债率低于 50% 的公司，列出指标口径和数据日期。 |
 | **深度对比** | 结合公司财报、行业数据与近期公告，比较两家公司的盈利驱动、现金流和主要风险，并附上来源。 |
 
-## Build with us · 一起构建
+## Community & Contributing · 社区与共建
 
-欢迎围绕真实投研与开发场景参与贡献：
+欢迎开发者、量化研究者与投研从业者围绕真实业务场景参与共建：
 
-- **问题反馈**：在对应仓库的 Issues 中提供复现步骤、客户端环境与预期结果。
-- **改进建议**：欢迎通过 Pull Request 完善文档、补充使用示例或优化技能流程。
+- **问题反馈**：在对应仓库的 Issues 中提交复现步骤、客户端版本（Codex / Claude Code / Cursor 等）与预期结果。
+- **代码与文档贡献**：欢迎通过 Pull Request 补充接入示例、完善文档或优化投研技能工作流。
+- **场景与实践交流**：欢迎分享你基于妙想 MCP 与 Skills 构建的投研 Agent、选股脚本或自动化报告流程。
 
-[MCP Issues](https://github.com/ai-eastmoney/EastmoneyMCP/issues) · [Skills Issues](https://github.com/ai-eastmoney/EastmoneySkills/issues)
+[浏览全部仓库](https://github.com/orgs/ai-eastmoney/repositories) · [EastmoneyMCP Issues](https://github.com/ai-eastmoney/EastmoneyMCP/issues) · [EastmoneySkills Issues](https://github.com/ai-eastmoney/EastmoneySkills/issues)
 
 ## About Eastmoney · 关于东方财富
 
