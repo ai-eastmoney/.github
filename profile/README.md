@@ -28,7 +28,7 @@
 | **Financial Q&A** | **[妙想问答](https://ai.eastmoney.com/)** | 面向投资者与研究者的金融多模态智能问答，支持行情复盘、个股/基金/宏观分析、图表生成与观点全程溯源。 |
 | **Agent Workspace** | **[妙想 Work](https://ai.eastmoney.com/work)** | 下一代智能投研工作台，支持一句话交办复杂投研任务，打通信息检索、数据分析、报告撰写与办公协同。 |
 | **AI Research & Experts** | **[妙想专家](https://ai.eastmoney.com/experts) · AI 研究员** | 面向专业投研场景的多专家协同体系，支持深度研报解读、研报框架复现与可刷新的 Choice 数据底稿生成。 |
-| **Data Foundation** | **Choice 金融数据底座** | 覆盖 A 股、港美股、基金、债券与宏观经济的全市场结构化数据，以及上市公司公告、研报与实时资讯。 |
+| **Data Foundation** | **[Choice 金融数据底座](https://choice.eastmoney.com/)** | 覆盖 A 股、港美股、基金、债券与宏观经济的全市场结构化数据，以及上市公司公告、研报与实时资讯。 |
 | **Developer Ecosystem** | **[EastmoneyMCP](https://github.com/ai-eastmoney/EastmoneyMCP) · [EastmoneySkills](https://github.com/ai-eastmoney/EastmoneySkills)** | 面向 AI Agent 的标准化工具协议与可复用技能包，覆盖金融取数、条件选股、个股诊断、行业研究与报告生成。 |
 
 ## Built for financial research · 为专业投研而构建
@@ -88,7 +88,7 @@ npx skills add ai-eastmoney/EastmoneySkills --skill mx-finance-data stock-diagno
 
 **Eastmoney Miaoxiang brings financial intelligence to both people and AI agents.**
 
-Backed by **Eastmoney (SZSE: 300059)**, our self-developed **Miaoxiang Financial LLM**, and **Choice Financial Data**, our ecosystem spans **Miaoxiang Q&A**, **[Miaoxiang Work](https://ai.eastmoney.com/work)**, **[Miaoxiang Experts](https://ai.eastmoney.com/experts) & AI Researcher**, and open developer tooling:
+Backed by **Eastmoney (SZSE: 300059)**, our self-developed **Miaoxiang Financial LLM**, and **[Choice Financial Data](https://choice.eastmoney.com/)**, our ecosystem spans **Miaoxiang Q&A**, **[Miaoxiang Work](https://ai.eastmoney.com/work)**, **[Miaoxiang Experts](https://ai.eastmoney.com/experts) & AI Researcher**, and open developer tooling:
 
 - **[EastmoneyMCP](https://github.com/ai-eastmoney/EastmoneyMCP/blob/main/README.en.md)**: Connects MCP-compatible clients (Codex, Claude Code, Cursor, etc.) to market data, financial statements, stock screening, and financial news/announcements.
 - **[EastmoneySkills](https://github.com/ai-eastmoney/EastmoneySkills/blob/main/README.en.md)**: Provides reusable Agent Skills for financial data retrieval, equity diagnosis, industry research, and report generation.
